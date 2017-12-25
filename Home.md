@@ -9,3 +9,5 @@ import universe._
 
 
 ### Spark Catalyst
+
+[deep dive into spark sql's catalyst optimizer](https://databricks.com/blog/2015/04/13/deep-dive-into-spark-sqls-catalyst-optimizer.html)
